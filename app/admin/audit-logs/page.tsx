@@ -73,7 +73,7 @@ export default async function AuditLogsPage({
                 </tr>
               </thead>
               <tbody>
-                {logs.map((log) => (
+                {logs.map((log: any) => (
                   <tr key={log.id} style={{ borderBottom: '1px solid var(--border-color)' }}>
                     <td style={{ padding: '1rem', color: 'var(--text-primary)', fontSize: '0.875rem' }}>
                       {new Intl.DateTimeFormat('id-ID', {
