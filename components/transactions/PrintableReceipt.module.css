@@ -1,0 +1,206 @@
+.receiptWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  background-color: var(--bg-secondary);
+  min-height: 100vh;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 2rem;
+}
+
+.actionBtn, .printBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--border-radius-md);
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.actionBtn {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.printBtn {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.actionBtn:hover, .printBtn:hover {
+  opacity: 0.9;
+}
+
+.receipt {
+  background-color: white;
+  color: #000;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.receiptHeader {
+  padding: 2rem 2rem 1.5rem;
+  text-align: center;
+  border-bottom: 2px dashed #eee;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.receiptTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #666;
+  letter-spacing: 2px;
+}
+
+.receiptBody {
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  font-size: 0.875rem;
+}
+
+.label {
+  color: #666;
+  flex: 1;
+}
+
+.value {
+  font-weight: 500;
+  text-align: right;
+  flex: 1;
+}
+
+.valueBold {
+  font-weight: 700;
+  text-align: right;
+  flex: 1;
+  font-size: 1rem;
+}
+
+.statusBadge {
+  font-weight: 700;
+  color: #10b981;
+  background-color: #d1fae5;
+  padding: 0.1rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.divider {
+  height: 1px;
+  background-color: #eee;
+  margin: 0.5rem 0;
+}
+
+.rowTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.125rem;
+  font-weight: 800;
+  margin-top: 0.5rem;
+}
+
+.receiptFooter {
+  padding: 1.5rem 2rem 2rem;
+  text-align: center;
+  background-color: #fafafa;
+  border-top: 2px dashed #eee;
+}
+
+.footerText {
+  font-size: 0.75rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.qrContainer {
+  display: inline-block;
+  padding: 0.5rem;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #eaeaea;
+  margin-bottom: 1rem;
+}
+
+.thankYou {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Print optimizations */
+@media print {
+  @page {
+    margin: 0;
+    size: 80mm auto; /* Standard thermal receipt size width */
+  }
+
+  :global(body) * {
+    visibility: hidden; /* Hide everything by default */
+  }
+
+  .receiptWrapper, .receiptWrapper * {
+    visibility: visible;
+  }
+
+  .receiptWrapper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+  }
+
+  .actions {
+    display: none !important;
+  }
+
+  .receipt {
+    box-shadow: none;
+    max-width: 100%;
+    border-radius: 0;
+    width: 100%;
+  }
+
+  /* Make sure background colors print (e.g., status badge) */
+  .receiptWrapper * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}

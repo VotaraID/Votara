@@ -1,0 +1,160 @@
+.header {
+  margin-bottom: var(--spacing-6);
+  padding-bottom: var(--spacing-4);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.mobileOnly {
+  display: none;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-1);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.card {
+  background-color: var(--bg-primary);
+  border: none;
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-6);
+  margin-bottom: var(--spacing-6);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); /* Subtle shadow instead of border */
+}
+
+.statRow {
+  display: flex;
+  gap: var(--spacing-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--spacing-6);
+}
+
+.statRow:last-child {
+  margin-bottom: 0;
+}
+
+.statCard {
+  flex: 1;
+  min-width: 200px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color); /* Kept subtle border for stats */
+  border-radius: var(--border-radius-md);
+  padding: var(--spacing-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.statLabel {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--brand-primary);
+}
+
+.formGroup {
+  margin-bottom: var(--spacing-4);
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-2);
+}
+
+.input {
+  width: 100%;
+  padding: var(--spacing-3) var(--spacing-4);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: all var(--transition-fast);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.input:disabled {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    box-shadow: none;
+  }
+  
+  .statRow {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-3);
+  }
+  
+  .statCard {
+    min-width: 0; /* Override flex min-width */
+    padding: var(--spacing-4);
+  }
+  
+  .desktopOnly {
+    display: none !important;
+  }
+  
+  .mobileOnly {
+    display: block !important;
+  }
+  
+  .headerFlex {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: var(--spacing-4);
+  }
+  
+  .headerFlex > * {
+    width: 100%;
+  }
+
+  .headerFlex button {
+    width: 100%; /* Make button full width on mobile so it doesn't squash */
+  }
+
+  .eventRow {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: var(--spacing-4);
+  }
+
+  .eventRowRight {
+    text-align: left !important;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .eventRowRight > div {
+    margin-top: 0 !important;
+  }
+}

@@ -1,0 +1,217 @@
+.detailContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--spacing-8) var(--spacing-4);
+}
+
+.banner {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  height: auto;
+  object-fit: cover;
+  border-radius: var(--border-radius-lg);
+  margin-bottom: var(--spacing-6);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+}
+
+.bannerPlaceholder {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  height: auto;
+  min-height: 200px;
+  border-radius: var(--border-radius-lg);
+  margin-bottom: var(--spacing-6);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: var(--text-tertiary);
+}
+
+.eventMeta {
+  display: flex;
+  gap: var(--spacing-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--spacing-8);
+}
+
+.metaBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--border-radius-full);
+  font-size: 0.85rem;
+  font-weight: 500;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.countdown {
+  display: flex;
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-8);
+}
+
+.countdownUnit {
+  text-align: center;
+  padding: var(--spacing-3) var(--spacing-4);
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--border-color);
+  min-width: 70px;
+  box-shadow: var(--shadow-sm);
+}
+
+.countdownNumber {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  display: block;
+  letter-spacing: -0.02em;
+}
+
+.countdownLabel {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  margin-top: 0.1rem;
+}
+
+.leaderboard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.candidateRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  padding: var(--spacing-4) var(--spacing-5);
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.candidateRow:hover {
+  border-color: var(--text-primary);
+  transform: translateX(4px);
+}
+
+.rank {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  min-width: 30px;
+  text-align: center;
+}
+
+.candidateInfo {
+  flex: 1;
+}
+
+.candidateName {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.candidateDesc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.15rem;
+}
+
+.voteCount {
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--text-primary);
+  text-align: right;
+  letter-spacing: -0.01em;
+}
+
+.voteLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  display: block;
+}
+
+.categoryCard {
+  padding: var(--spacing-5);
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.categoryCard:hover {
+  border-color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+.categoryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-2);
+}
+
+.categoryName {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: var(--text-primary);
+}
+
+.categoryPrice {
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--text-primary);
+}
+
+.stockBar {
+  height: 4px;
+  background-color: var(--bg-tertiary);
+  border-radius: 2px;
+  margin-top: var(--spacing-4);
+  overflow: hidden;
+}
+
+.stockFill {
+  height: 100%;
+  border-radius: 2px;
+  background-color: var(--text-primary);
+  transition: width 0.3s ease;
+}
+
+.stockWarning {
+  background-color: var(--text-secondary);
+}
+
+.stockDanger {
+  background-color: var(--error);
+}
+
+@media (max-width: 768px) {
+  .detailContainer {
+    padding: var(--spacing-6) var(--spacing-4);
+  }
+
+  .countdown {
+    gap: var(--spacing-2);
+  }
+
+  .banner, .bannerPlaceholder {
+    aspect-ratio: 16 / 9;
+  }
+}

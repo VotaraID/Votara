@@ -1,0 +1,118 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f6;
+  padding: 1.5rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: #111827;
+  margin-bottom: 2rem;
+}
+
+.iconWrapperSuccess {
+  color: #10b981;
+  margin-bottom: 1rem;
+}
+
+.iconWrapperWarning {
+  color: #f59e0b;
+  margin-bottom: 1rem;
+}
+
+.iconWrapperError {
+  color: #ef4444;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.titleError {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ef4444;
+  margin-bottom: 0.5rem;
+}
+
+.message {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.detailsBox {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  color: #6b7280;
+  flex: 1;
+}
+
+.value {
+  color: #111827;
+  font-weight: 500;
+  flex: 1;
+  text-align: right;
+  word-break: break-all;
+}
+
+.valueBold {
+  color: #111827;
+  font-weight: 700;
+  flex: 1;
+  text-align: right;
+}
+
+.divider {
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 1rem 0;
+}
+
+.rowTotal {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}

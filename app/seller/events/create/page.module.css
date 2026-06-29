@@ -1,0 +1,26 @@
+.createGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.eventTypeCard {
+  cursor: pointer;
+  height: 100%;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.eventTypeCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.votingCard:hover {
+  border-color: var(--brand-primary);
+}
+
+.ticketCard:hover {
+  border-color: var(--success);
+}

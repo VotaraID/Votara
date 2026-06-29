@@ -1,0 +1,74 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  border-radius: var(--border-radius-full);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.sm {
+  padding: var(--spacing-2) var(--spacing-4);
+  font-size: 0.8rem;
+}
+
+.md {
+  padding: var(--spacing-3) var(--spacing-6);
+  font-size: 0.95rem;
+}
+
+.lg {
+  padding: var(--spacing-4) var(--spacing-8);
+  font-size: 1.1rem;
+}
+
+.primary {
+  background-color: var(--brand-primary);
+  color: var(--brand-primary-foreground);
+  box-shadow: var(--shadow-sm);
+}
+
+.primary:hover {
+  background-color: var(--brand-primary-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.secondary {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.secondary:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--text-tertiary);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  color: var(--text-primary);
+}
+
+.glass:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.danger {
+  background-color: var(--error, #ef4444);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.danger:hover {
+  background-color: #dc2626;
+  box-shadow: var(--shadow-md);
+}
+
+.fullWidth {
+  width: 100%;
+}
